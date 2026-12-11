@@ -1,0 +1,138 @@
+{
+  "version": "1.0.0",
+  "totalAssets": 22,
+  "assets": [
+    {
+      "slot": "about__features__card-image-3",
+      "targetFile": "/assets/images/about__features__card-image-3.jpg",
+      "sourceFile": "website-images/about__features__card-image-3.jpg",
+      "sha256": "e2ebab5bd322d0a1ac025380acede00cee81f3ea0c0bc8377ce4dedcb8e0c6f3"
+    },
+    {
+      "slot": "about__features__card-image",
+      "targetFile": "/assets/images/about__features__card-image.jpg",
+      "sourceFile": "website-images/about__features__card-image.jpg",
+      "sha256": "c997e52b15706d92238ef9f649ab72c5f4e7c46b736777e6c736c4436dba2bfc"
+    },
+    {
+      "slot": "about__hero__background",
+      "targetFile": "/assets/images/about__hero__background.jpg",
+      "sourceFile": "website-images/about__hero__background.jpg",
+      "sha256": "040d253b6fb01be10c04fd13905d28b2883870712022f8c63c287d5840438ed4"
+    },
+    {
+      "slot": "contact__hero__background",
+      "targetFile": "/assets/images/contact__hero__background.jpg",
+      "sourceFile": "website-images/contact__hero__background.jpg",
+      "sha256": "1e3c339533184301d534583decec86ecb0984649e0c9eef959f5b53cac457f8b"
+    },
+    {
+      "slot": "denim__hero__background",
+      "targetFile": "/assets/images/denim__hero__background.jpg",
+      "sourceFile": "website-images/denim__hero__background.jpg",
+      "sha256": "e15146e11b81a9e3fb4e39db06c15cc65714b1a6a4746444fdb2ccdecedd39fb"
+    },
+    {
+      "slot": "denim__product-grid__card-image-2",
+      "targetFile": "/assets/images/denim__product-grid__card-image-2.jpg",
+      "sourceFile": "website-images/denim__product-grid__card-image-2.jpg",
+      "sha256": "0eb74c9b9010fe6459e2dee8f3a588932e78b7e71da01a6bcf7ac09d3c27d638"
+    },
+    {
+      "slot": "denim__product-grid__card-image-3",
+      "targetFile": "/assets/images/denim__product-grid__card-image-3.jpg",
+      "sourceFile": "website-images/denim__product-grid__card-image-3.jpg",
+      "sha256": "99beaaa8ddcaea7a32ceb41f10fb10e850876c2b1833f58253a744c8b9a26403"
+    },
+    {
+      "slot": "denim__product-grid__card-image",
+      "targetFile": "/assets/images/denim__product-grid__card-image.jpg",
+      "sourceFile": "website-images/denim__product-grid__card-image.jpg",
+      "sha256": "9a7895e2392bfed353de4c1a498d77e07f77a8e25b26e3affdc42b78190f930b"
+    },
+    {
+      "slot": "home__features__card-image-2",
+      "targetFile": "/assets/images/home__features__card-image-2.jpg",
+      "sourceFile": "website-images/home__features__card-image-2.jpg",
+      "sha256": "2fc50558a1d19843b91d2004ee1c31e269e83a03c655f08377d670c07da21624"
+    },
+    {
+      "slot": "home__features__card-image-3",
+      "targetFile": "/assets/images/home__features__card-image-3.jpg",
+      "sourceFile": "website-images/home__features__card-image-3.jpg",
+      "sha256": "3608f5426c1af495b6dba3b2c8c07f1b45ed668d1264392fc46d36197929a1d6"
+    },
+    {
+      "slot": "home__features__card-image-4",
+      "targetFile": "/assets/images/home__features__card-image-4.jpg",
+      "sourceFile": "website-images/home__features__card-image-4.jpg",
+      "sha256": "e1fc3e21ff1763891eefbea38e5c8b5b3d56ecb845b3fa34270d09cc098e2c02"
+    },
+    {
+      "slot": "home__features__card-image-5",
+      "targetFile": "/assets/images/home__features__card-image-5.jpg",
+      "sourceFile": "website-images/home__features__card-image-5.jpg",
+      "sha256": "55fe432d1704c82896512471d44f3e39e70858f7ab57d6b7ab6513070f1499b2"
+    },
+    {
+      "slot": "home__features__card-image",
+      "targetFile": "/assets/images/home__features__card-image.jpg",
+      "sourceFile": "website-images/home__features__card-image.jpg",
+      "sha256": "8fe9836ff81c18610007f9c7c7406d29d043e042348954be14cc42ddf7c99822"
+    },
+    {
+      "slot": "home__hero__background",
+      "targetFile": "/assets/images/home__hero__background.jpg",
+      "sourceFile": "website-images/home__hero__background.jpg",
+      "sha256": "511bb78f045ca76c504033cb8f74f64262bc81015fe1e77842bc69ffa5007b8d"
+    },
+    {
+      "slot": "shop__hero__background",
+      "targetFile": "/assets/images/shop__hero__background.jpg",
+      "sourceFile": "website-images/shop__hero__background.jpg",
+      "sha256": "ef03859a6a85443dd1a9f6165d6149cccab201817ef2fe21fed64c467877b4b4"
+    },
+    {
+      "slot": "shop__product-grid__card-image-2",
+      "targetFile": "/assets/images/shop__product-grid__card-image-2.jpg",
+      "sourceFile": "website-images/shop__product-grid__card-image-2.jpg",
+      "sha256": "ddd6b42fb6feb8d7246f69099b693fabb359c57e6612d11eb15592a90898ac1e"
+    },
+    {
+      "slot": "shop__product-grid__card-image-3",
+      "targetFile": "/assets/images/shop__product-grid__card-image-3.jpg",
+      "sourceFile": "website-images/shop__product-grid__card-image-3.jpg",
+      "sha256": "be4775e92dfdd692589719d5f496fda9e941db3e7eb2b26a769fc6bfc0977f19"
+    },
+    {
+      "slot": "shop__product-grid__card-image",
+      "targetFile": "/assets/images/shop__product-grid__card-image.jpg",
+      "sourceFile": "website-images/shop__product-grid__card-image.jpg",
+      "sha256": "1054c590cf621f5303d6fa0a51ed1fc27982deec5e20c4e5ef1dfdd874433d86"
+    },
+    {
+      "slot": "tees-and-hoodies__hero__background",
+      "targetFile": "/assets/images/tees-and-hoodies__hero__background.jpg",
+      "sourceFile": "website-images/tees-and-hoodies__hero__background.jpg",
+      "sha256": "8c1b3fb0a951be49eeec156b4394e943b5bfa17faf471a368d2fdcc5495706e9"
+    },
+    {
+      "slot": "tees-and-hoodies__product-grid__card-image-2",
+      "targetFile": "/assets/images/tees-and-hoodies__product-grid__card-image-2.jpg",
+      "sourceFile": "website-images/tees-and-hoodies__product-grid__card-image-2.jpg",
+      "sha256": "57629fb906c510b6ba4bcd07def9173ecab3c2b1ab609b61eab2dcd06ab727cb"
+    },
+    {
+      "slot": "tees-and-hoodies__product-grid__card-image-3",
+      "targetFile": "/assets/images/tees-and-hoodies__product-grid__card-image-3.jpg",
+      "sourceFile": "website-images/tees-and-hoodies__product-grid__card-image-3.jpg",
+      "sha256": "56e7cdde53919e55fc2350cbd393c1fc654b35b84e3802e14c3eb64bc797feca"
+    },
+    {
+      "slot": "tees-and-hoodies__product-grid__card-image-4",
+      "targetFile": "/assets/images/tees-and-hoodies__product-grid__card-image-4.jpg",
+      "sourceFile": "website-images/tees-and-hoodies__product-grid__card-image-4.jpg",
+      "sha256": "63501eed0f5b8e74950b2aafda288ebab8e1c2c7ced853e2633716c8c8734008"
+    }
+  ]
+}

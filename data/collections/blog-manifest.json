@@ -1,0 +1,128 @@
+{
+  "postTypeSlug": "blog",
+  "routePrefix": "/blog",
+  "includeParentSlug": true,
+  "generatedAt": "2026-12-11T15:45:44.522Z",
+  "posts": [
+    {
+      "id": "2dd3813f-ce6e-4bb3-a905-c15eb8a9d9ba",
+      "title": "How to Compare Streetwear Quality?",
+      "slug": "how-to-compare-streetwear-quality",
+      "url": "/blog/how-to-compare-streetwear-quality",
+      "categorySlug": "acid-wash-t-shirts",
+      "categoryName": "Acid Wash T-Shirts",
+      "tags": [],
+      "excerpt": "Learning how to compare streetwear quality helps you judge fabric weight, stitching, washes, and construction before spending money on new pieces.",
+      "featuredImageUrl": "/assets/cpt/f55e73bbccf6a33b.webp",
+      "updatedAt": "2026-12-11T15:44:50.129Z"
+    },
+    {
+      "id": "3cc8dfb0-fa09-4d0c-a823-b2eba60cce66",
+      "title": "Acid Wash T-Shirts vs Heavyweight Graphic",
+      "slug": "acid-wash-t-shirts-vs-heavyweight-graphic",
+      "url": "/blog/acid-wash-t-shirts-vs-heavyweight-graphic",
+      "categorySlug": "acid-wash-t-shirts",
+      "categoryName": "Acid Wash T-Shirts",
+      "tags": [],
+      "excerpt": "Acid wash t-shirts vs heavyweight graphic tees compared on texture, print durability, styling range, and care so you can buy with confidence.",
+      "featuredImageUrl": "/assets/cpt/50f82f7ff9c84d5c.webp",
+      "updatedAt": "2026-12-11T15:45:01.413Z"
+    },
+    {
+      "id": "5d6c4d61-55ac-40d6-bcd6-0f4dc4d34845",
+      "title": "How to Choose Acid Wash T-Shirts",
+      "slug": "how-to-choose-acid-wash-t-shirts",
+      "url": "/blog/how-to-choose-acid-wash-t-shirts",
+      "categorySlug": "acid-wash-t-shirts",
+      "categoryName": "Acid Wash T-Shirts",
+      "tags": [],
+      "excerpt": "Learn how to choose acid wash t-shirts by evaluating fabric weight, wash pattern, fit, construction quality, and styling potential before you buy.",
+      "featuredImageUrl": "/assets/cpt/e5ee6c5867c0576a.webp",
+      "updatedAt": "2026-12-11T15:45:00.002Z"
+    },
+    {
+      "id": "b56ed260-eb54-490e-a7b3-2a133706a2d0",
+      "title": "7 Mistakes Buyers Make with Streetwear",
+      "slug": "7-mistakes-buyers-make-with-streetwear",
+      "url": "/blog/7-mistakes-buyers-make-with-streetwear",
+      "categorySlug": "heavyweight-graphic",
+      "categoryName": "Heavyweight Graphic",
+      "tags": [],
+      "excerpt": "Buyers often overpay, misjudge sizing, and skip fabric research when shopping streetwear, so this guide covers the seven mistakes to avoid before checkout.",
+      "featuredImageUrl": "/assets/cpt/ab0fb70728e5c326.webp",
+      "updatedAt": "2026-12-11T15:44:53.068Z"
+    },
+    {
+      "id": "293a3b15-e4c5-4aa1-86ae-d5acf6f237b6",
+      "title": "How to Care for Streetwear?",
+      "slug": "how-to-care-for-streetwear",
+      "url": "/blog/how-to-care-for-streetwear",
+      "categorySlug": "oversized-hoodies",
+      "categoryName": "Oversized Hoodies",
+      "tags": [],
+      "excerpt": "This guide explains how to care for streetwear through correct washing, drying, storage, and repair habits that preserve fit, fabric, and graphics.",
+      "featuredImageUrl": "/assets/cpt/d3b92b905cf6801b.webp",
+      "updatedAt": "2026-12-11T15:45:06.536Z"
+    },
+    {
+      "id": "f7fe2ab0-8363-490d-b0e4-154b78bcda56",
+      "title": "What Drives Acid Wash T-Shirts Pricing?",
+      "slug": "what-drives-acid-wash-t-shirts-pricing",
+      "url": "/blog/what-drives-acid-wash-t-shirts-pricing",
+      "categorySlug": "acid-wash-t-shirts",
+      "categoryName": "Acid Wash T-Shirts",
+      "tags": [],
+      "excerpt": "Acid wash t-shirt prices reflect fabric weight, wash technique, construction quality, and brand positioning before you check out.",
+      "featuredImageUrl": "/assets/cpt/0b794657dc83d82c.webp",
+      "updatedAt": "2026-12-11T15:45:23.984Z"
+    },
+    {
+      "id": "b2412630-b086-4b6b-9f71-52ee7938a652",
+      "title": "5 Essential Features in Streetwear",
+      "slug": "5-essential-features-in-streetwear",
+      "url": "/blog/5-essential-features-in-streetwear",
+      "categorySlug": "washed-denim-jackets",
+      "categoryName": "Washed Denim Jackets",
+      "tags": [],
+      "excerpt": "Learn the 5 essential features in streetwear that separate durable, well-made pieces from fast-fashion imitations before you spend another dollar.",
+      "featuredImageUrl": "/assets/cpt/939eeb1198aa04cf.webp",
+      "updatedAt": "2026-12-11T15:45:25.167Z"
+    },
+    {
+      "id": "c986e4bd-ffdf-431a-848b-080dc8e429c1",
+      "title": "Entry vs Pro Streetwear",
+      "slug": "entry-vs-pro-streetwear",
+      "url": "/blog/entry-vs-pro-streetwear",
+      "categorySlug": "oversized-hoodies",
+      "categoryName": "Oversized Hoodies",
+      "tags": [],
+      "excerpt": "This comparison explains how entry vs pro streetwear differs across fabric weight, construction, fit, and pricing so buyers can choose the right tier.",
+      "featuredImageUrl": "/assets/cpt/72e96a3b575ae559.webp",
+      "updatedAt": "2026-12-11T15:45:31.855Z"
+    },
+    {
+      "id": "6b9b30c2-6524-44ca-990d-93a2da5e4098",
+      "title": "Buying Guide for Streetwear",
+      "slug": "buying-guide-for-streetwear",
+      "url": "/blog/buying-guide-for-streetwear",
+      "categorySlug": "heavyweight-graphic",
+      "categoryName": "Heavyweight Graphic",
+      "tags": [],
+      "excerpt": "This buying guide for streetwear explains fabric weights, fits, washes, and construction details so you can shop heavyweight apparel with confidence.",
+      "featuredImageUrl": "/assets/cpt/613a3f6adbfde69d.webp",
+      "updatedAt": "2026-12-11T15:45:34.416Z"
+    },
+    {
+      "id": "d3a5802d-d631-41ba-bc0e-cb589fd4ff2d",
+      "title": "Sizing and Spec Guide for Acid Wash T-Shirts",
+      "slug": "sizing-and-spec-guide-for-acid-wash-t-shirts",
+      "url": "/blog/sizing-and-spec-guide-for-acid-wash-t-shirts",
+      "categorySlug": "washed-denim-jackets",
+      "categoryName": "Washed Denim Jackets",
+      "tags": [],
+      "excerpt": "This sizing and spec guide for acid wash t-shirts explains how measurements, fabric weight, and wash processes affect fit before you order online.",
+      "featuredImageUrl": "/assets/cpt/2f00c0a7d82513b5.webp",
+      "updatedAt": "2026-12-11T15:45:38.074Z"
+    }
+  ]
+}

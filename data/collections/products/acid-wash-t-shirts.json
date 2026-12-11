@@ -1,0 +1,286 @@
+{
+  "id": "805f25e0-ca55-44c4-ab65-951314548097",
+  "title": "Acid Wash T Shirts",
+  "slug": "acid-wash-t-shirts",
+  "primaryKeyword": "acid wash t-shirts",
+  "categoryId": null,
+  "categoryName": null,
+  "categorySlug": null,
+  "tags": [],
+  "content": {
+    "cta": {
+      "headline": "Grab Your Acid Wash Tee",
+      "buttonLink": "/contact?service=Acid%20Wash%20T%20Shirts",
+      "buttonText": "Add to Cart",
+      "description": "Heavyweight cotton, hand-finished wash and direct online checkout. Questions? Contact our Los Angeles team for fit and styling help."
+    },
+    "sku": "ACID-WASH-T-SHIR-01",
+    "faqs": [
+      {
+        "answer": "Each tee is cut from heavyweight cotton and finished with a hand-applied acid wash, so the texture and tone vary slightly from piece to piece for a one-of-one feel.",
+        "question": "What makes your acid wash t-shirts different?"
+      },
+      {
+        "answer": "Machine wash cold inside out and tumble dry low. The garment is pre-shrunk, so the fit holds with proper care.",
+        "question": "How should I wash my acid wash tee?"
+      },
+      {
+        "answer": "Classic fits run true to size, while the oversized fit is cut roomier. If you are between sizes, our client care team can help you choose.",
+        "question": "Do the tees run true to size?"
+      },
+      {
+        "answer": "Yes. Unworn tees can be exchanged. Reach out through our contact page and we will sort it quickly.",
+        "question": "Can I exchange my tee if the fit is wrong?"
+      }
+    ],
+    "hero": {
+      "ctaLink": "/contact?service=Acid%20Wash%20T%20Shirts",
+      "ctaText": "Add to Cart",
+      "headline": "Acid Wash T Shirts",
+      "subheadline": "Heavyweight cotton tees with a hand-finished acid wash, made for everyday streetwear. Shop direct from Cinder & Loom with fast checkout from Los Angeles."
+    },
+    "price": 48,
+    "slots": {
+      "internal_link_shop": "/shop",
+      "internal_link_contact": "/contact",
+      "internal_link_graphic_tees": "/products/heavyweight-graphic-tees"
+    },
+    "excerpt": "Heavyweight 100% cotton acid wash t-shirt with a hand-finished wash, ribbed collar and reinforced seams. Available in oversized and classic fits, sizes S to XXL",
+    "process": {
+      "steps": [
+        {
+          "title": "Browse the Shop",
+          "stepNumber": 1,
+          "description": "Explore acid wash t-shirts and matching streetwear pieces across the full Cinder & Loom range."
+        },
+        {
+          "title": "Pick Your Fit",
+          "stepNumber": 2,
+          "description": "Choose oversized or classic, then select your size from S to XXL."
+        },
+        {
+          "title": "Add to Cart",
+          "stepNumber": 3,
+          "description": "Check out securely online with instant order confirmation."
+        },
+        {
+          "title": "Wear It In",
+          "stepNumber": 4,
+          "description": "Your tee ships from Los Angeles, ready to layer from day one."
+        }
+      ],
+      "headline": "From Cart to Closet"
+    },
+    "currency": "USD",
+    "features": [
+      {
+        "title": "Heavyweight Cotton",
+        "description": "Thick, structured cotton that holds its shape and drape through every wear and wash."
+      },
+      {
+        "title": "Hand-Finished Wash",
+        "description": "Each acid wash is applied by hand, giving every tee its own depth and character."
+      },
+      {
+        "title": "Oversized Streetwear Fit",
+        "description": "Relaxed contemporary cuts designed for layering with hoodies and denim overshirts."
+      },
+      {
+        "title": "Direct Online Checkout",
+        "description": "Add to cart and check out in seconds with secure payment and order confirmation."
+      },
+      {
+        "title": "Dedicated Client Care",
+        "description": "Real support from our Los Angeles team for sizing, styling and order questions."
+      }
+    ],
+    "overview": [
+      "Cinder & Loom acid wash t-shirts deliver washed-out texture on heavyweight cotton, built for oversized streetwear fits. Each tee is garment-dyed and finished for a lived-in look from day one.",
+      "Designed for anyone building a layered, contemporary wardrobe, these tees pair with hoodies, denim jackets and overshirts. Add to cart and check out directly online."
+    ],
+    "sections": [
+      {
+        "id": "explore",
+        "bullets": [
+          "Heavyweight cotton with a structured drape",
+          "Hand-finished acid wash, no two exactly alike",
+          "Oversized and classic fits available",
+          "Garment-dyed for lasting washed-out tone",
+          "Pairs with hoodies, denim jackets and overshirts"
+        ],
+        "eyebrow": "The Collection",
+        "heading": "Explore Acid Wash T Shirts",
+        "layoutHint": "split-image",
+        "paragraphs": [
+          "Our acid wash t-shirts are cut from heavyweight cotton and finished with a hand-treated wash for depth and character. Browse the full range in the shop and pair them with our heavyweight graphic tees for a complete rotation."
+        ]
+      },
+      {
+        "id": "details",
+        "table": {
+          "rows": [
+            [
+              "Fabric",
+              "Heavyweight 100% cotton"
+            ],
+            [
+              "Fit",
+              "Oversized and classic options"
+            ],
+            [
+              "Wash",
+              "Hand-finished acid wash"
+            ],
+            [
+              "Sizes",
+              "S to XXL"
+            ],
+            [
+              "Care",
+              "Machine wash cold, tumble dry low"
+            ]
+          ],
+          "headers": [
+            "Spec",
+            "Detail"
+          ]
+        },
+        "bullets": [
+          "Reinforced shoulder and collar stitching",
+          "Pre-shrunk cotton to hold fit after washing",
+          "Machine wash cold, dry low for best results",
+          "Sizes from S through XXL",
+          "Quality-checked before every order ships"
+        ],
+        "eyebrow": "Product Details",
+        "heading": "Built Heavy, Washed Right",
+        "layoutHint": "comparison-table",
+        "paragraphs": [
+          "Every tee is inspected for wash consistency, stitching and fit before it ships. Reinforced seams and a ribbed collar keep the shape through repeated wear and washing."
+        ]
+      },
+      {
+        "id": "styling",
+        "bullets": [
+          "Layer under zip or pullover hoodies",
+          "Top with a selvedge denim jacket for contrast",
+          "Tuck into washed denim for a cleaner silhouette",
+          "Go oversized with relaxed-fit bottoms"
+        ],
+        "eyebrow": "How To Wear It",
+        "heading": "Style It Your Way",
+        "layoutHint": "icon-list",
+        "paragraphs": [
+          "Acid wash t-shirts anchor layered streetwear looks without trying too hard. Throw one under a washed denim jacket or wear it solo with relaxed denim for an easy Los Angeles uniform."
+        ]
+      },
+      {
+        "id": "shipping",
+        "bullets": [
+          "Direct online cart and secure checkout",
+          "Dedicated client care for fit and styling help",
+          "Ships from Los Angeles, CA",
+          "Simple exchanges on unworn items"
+        ],
+        "eyebrow": "Ordering & Support",
+        "heading": "Easy Ordering From Los Angeles",
+        "layoutHint": "checklist",
+        "paragraphs": [
+          "Order directly through our online cart with secure checkout. Questions on fit, wash or sizing? Our client care team is ready via the contact page."
+        ]
+      }
+    ],
+    "inventory": 18,
+    "description": "Heavyweight 100% cotton acid wash t-shirt with a hand-finished wash, ribbed collar and reinforced seams. Available in oversized and classic fits, sizes S to XXL. Quality-checked in Los Angeles before every order ships.",
+    "serviceAreas": [
+      "Los Angeles, CA"
+    ],
+    "specifications": {
+      "Fit": "Oversized and classic",
+      "Care": "Machine wash cold, tumble dry low",
+      "Sizes": "S to XXL",
+      "Fabric": "Heavyweight 100% cotton",
+      "Category": "Acid Wash T-Shirts",
+      "Shipping": "Ships from Los Angeles, CA"
+    },
+    "featuredImageUrl": "/assets/cpt/29f2a30f1bab1f0d.webp",
+    "imagePromptVersion": 2,
+    "contentSchemaVersion": 3
+  },
+  "featuredImageUrl": "/assets/cpt/29f2a30f1bab1f0d.webp",
+  "seoMetadata": {
+    "h1": "Acid Wash T Shirts",
+    "firstH2": "Explore Acid Wash T Shirts",
+    "schemas": [
+      {
+        "sku": "ACID-WASH-T-SHIR-01",
+        "name": "Acid Wash T Shirts",
+        "@type": "Product",
+        "brand": {
+          "name": "Cinder & Loom",
+          "@type": "Brand"
+        },
+        "offers": {
+          "url": "https://wlr-cinder-loom-3f617b38.vercel.app/products/acid-wash-t-shirts",
+          "@type": "Offer",
+          "price": 48,
+          "availability": "https://schema.org/InStock",
+          "priceCurrency": "USD"
+        },
+        "@context": "https://schema.org",
+        "description": "Heavyweight 100% cotton acid wash t-shirt with a hand-finished wash, ribbed collar and reinforced seams. Available in oversized and classic fits, sizes S to XXL. Quality-checked in Los Angeles before every order ships."
+      },
+      {
+        "@type": "FAQPage",
+        "@context": "https://schema.org",
+        "mainEntity": [
+          {
+            "name": "What makes your acid wash t-shirts different?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "Each tee is cut from heavyweight cotton and finished with a hand-applied acid wash, so the texture and tone vary slightly from piece to piece for a one-of-one feel.",
+              "@type": "Answer"
+            }
+          },
+          {
+            "name": "How should I wash my acid wash tee?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "Machine wash cold inside out and tumble dry low. The garment is pre-shrunk, so the fit holds with proper care.",
+              "@type": "Answer"
+            }
+          },
+          {
+            "name": "Do the tees run true to size?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "Classic fits run true to size, while the oversized fit is cut roomier. If you are between sizes, our client care team can help you choose.",
+              "@type": "Answer"
+            }
+          },
+          {
+            "name": "Can I exchange my tee if the fit is wrong?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "Yes. Unworn tees can be exchanged. Reach out through our contact page and we will sort it quickly.",
+              "@type": "Answer"
+            }
+          }
+        ]
+      },
+      {
+        "url": "https://wlr-cinder-loom-3f617b38.vercel.app",
+        "name": "Cinder & Loom",
+        "@type": "LocalBusiness",
+        "@context": "https://schema.org",
+        "description": "Discover acid wash t-shirts with Cinder & Loom. Featuring verified standards and dedicated client care in Los Angeles. Get your quote today."
+      }
+    ],
+    "metaTitle": "Acid Wash T Shirts | Cinder & Loom Official Guide |...",
+    "keywordDensity": 2.34,
+    "primaryKeyword": "acid wash t-shirts",
+    "metaDescription": "Discover acid wash t-shirts with Cinder & Loom. Featuring verified standards and dedicated client care in Los Angeles. Get your quote today.",
+    "focusKeywordInSlug": true
+  },
+  "updatedAt": "2026-12-11T15:44:50.377Z"
+}

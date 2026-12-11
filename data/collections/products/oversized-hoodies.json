@@ -1,0 +1,261 @@
+{
+  "id": "3730775b-0cab-430f-95c6-bb0170d265f8",
+  "title": "Oversized Hoodies",
+  "slug": "oversized-hoodies",
+  "primaryKeyword": "oversized hoodies",
+  "categoryId": null,
+  "categoryName": null,
+  "categorySlug": null,
+  "tags": [],
+  "content": {
+    "cta": {
+      "headline": "Lock In Your Oversized Hoodie",
+      "buttonLink": "/contact?service=Oversized%20Hoodies",
+      "buttonText": "Add to Cart",
+      "description": "Heavyweight fleece, a true oversized cut, and verified standards on every order. Questions on fit? Our Los Angeles team is ready to help."
+    },
+    "sku": "CNL-OVSZ-HOODIE-01",
+    "faqs": [
+      {
+        "answer": "They run one to two sizes roomier through the body and shoulders with a boxy, dropped-shoulder cut. If you want a less exaggerated drape, size down one.",
+        "question": "How do oversized hoodies fit compared to standard hoodies?"
+      },
+      {
+        "answer": "The heavyweight fleece is pre-shrunk and dense enough to hold its shape. Wash cold and tumble low to keep the silhouette intact.",
+        "question": "Will the oversized fit stretch out or shrink over time?"
+      },
+      {
+        "answer": "Yes. The oversized block comes in both pullover and full-zip styles, finished in washed and pigment-dyed colorways.",
+        "question": "Do you offer pullover and zip versions?"
+      },
+      {
+        "answer": "Orders ship from Los Angeles, CA with tracking provided at checkout. Contact our client care team for current delivery timelines.",
+        "question": "How fast do orders ship from Los Angeles?"
+      }
+    ],
+    "hero": {
+      "ctaLink": "/contact?service=Oversized%20Hoodies",
+      "ctaText": "Add to Cart",
+      "headline": "Oversized Hoodies",
+      "subheadline": "Heavyweight fleece, dropped shoulders, and a boxy street-ready fit. Built in Los Angeles for layering season and beyond."
+    },
+    "price": 88,
+    "slots": {
+      "internal_links": "/shop, /contact, /products/washed-denim-jackets"
+    },
+    "excerpt": "The Cinder & Loom oversized hoodie is cut from heavyweight pre-shrunk fleece with dropped shoulders, a double-layer hood, and reinforced stitching throughout. A",
+    "process": {
+      "steps": [
+        {
+          "title": "Browse the Drop",
+          "stepNumber": 1,
+          "description": "Explore oversized hoodies, compare colorways, and review verified fit and fabric details."
+        },
+        {
+          "title": "Pick Your Fit",
+          "stepNumber": 2,
+          "description": "Select pullover or zip, choose your size, and confirm the relaxed oversized silhouette."
+        },
+        {
+          "title": "Add to Cart",
+          "stepNumber": 3,
+          "description": "Check out directly online with secure payment and clear order confirmation."
+        },
+        {
+          "title": "Wear and Layer",
+          "stepNumber": 4,
+          "description": "Receive your hoodie from Los Angeles and style it with the rest of the collection."
+        }
+      ],
+      "headline": "From Browse to Doorstep"
+    },
+    "currency": "USD",
+    "features": [
+      {
+        "title": "Heavyweight Fleece",
+        "description": "Dense, brushed-back fleece that holds structure and warmth without feeling stiff or bulky."
+      },
+      {
+        "title": "True Oversized Cut",
+        "description": "Dropped shoulders and a boxy body engineered to drape relaxed, not sloppy."
+      },
+      {
+        "title": "Washed Colorways",
+        "description": "Pigment-dyed and washed finishes that soften with wear and keep their depth."
+      },
+      {
+        "title": "Pullover or Zip",
+        "description": "Choose a clean pullover or a full-zip silhouette built on the same oversized block."
+      },
+      {
+        "title": "Direct Checkout",
+        "description": "Add to cart and check out in seconds with secure, straightforward online ordering."
+      },
+      {
+        "title": "Client Care Team",
+        "description": "Los Angeles-based support for fit, fabric, and styling questions before you buy."
+      }
+    ],
+    "overview": [
+      "Our oversized hoodies deliver the boxy, dropped-shoulder silhouette streetwear demands, cut from heavyweight fleece that holds its shape wash after wash.",
+      "Made for stylists, creatives, and everyday wearers across Los Angeles who want relaxed fit without sacrificing structure, warmth, or finish quality."
+    ],
+    "sections": [
+      {
+        "id": "explore-oversized",
+        "bullets": [
+          "Heavyweight fleece with structured drape",
+          "Pullover and full-zip options",
+          "Dropped shoulders and boxy body fit",
+          "Pigment-dyed and washed colorways",
+          "Ribbed cuffs and double-layer hood",
+          "Unisex sizing from S through XXL"
+        ],
+        "eyebrow": "The Collection",
+        "heading": "Explore Oversized Hoodies",
+        "layoutHint": "split-image",
+        "paragraphs": [
+          "Every hoodie in this drop is built on a heavyweight fleece base with an oversized cut through the body and sleeves. Choose pullover or zip styles in washed and pigment-dyed finishes."
+        ]
+      },
+      {
+        "id": "whats-included",
+        "bullets": [
+          "Double-needle stitching at stress points",
+          "Brushed interior for warmth and softness",
+          "Kangaroo pocket with reinforced openings",
+          "Pre-shrunk fabric to protect the fit",
+          "Tonal drawcords with metal tips"
+        ],
+        "eyebrow": "Build Quality",
+        "heading": "Built Heavy, Finished Clean",
+        "layoutHint": "icon-list",
+        "paragraphs": [
+          "Construction details matter when a fit is this relaxed. Reinforced seams, dense ribbing, and a double-layer hood keep the silhouette sharp through repeated wear and washing."
+        ]
+      },
+      {
+        "id": "styling",
+        "bullets": [
+          "Layer under washed denim jackets",
+          "Stack over acid-wash graphic tees",
+          "Balance with straight or relaxed denim",
+          "Finish with a denim overshirt in cooler months"
+        ],
+        "eyebrow": "How To Wear It",
+        "heading": "Style It With the Drop",
+        "layoutHint": "card-grid",
+        "paragraphs": [
+          "Oversized hoodies layer naturally with the rest of the Cinder & Loom range. Pair them with washed denim jackets or layered overshirts for a stacked, dimensional look."
+        ]
+      },
+      {
+        "id": "why-us",
+        "bullets": [
+          "Verified product standards on every listing",
+          "Direct online cart and secure checkout",
+          "Dedicated client care for sizing help",
+          "Fast shipping from Los Angeles, CA"
+        ],
+        "eyebrow": "Why Cinder & Loom",
+        "heading": "Verified Standards, Real Care",
+        "layoutHint": "checklist",
+        "paragraphs": [
+          "Shopping online should feel certain. Every product page lists verified scope details, and our Los Angeles-based team answers sizing and styling questions before you check out."
+        ]
+      }
+    ],
+    "inventory": 18,
+    "description": "The Cinder & Loom oversized hoodie is cut from heavyweight pre-shrunk fleece with dropped shoulders, a double-layer hood, and reinforced stitching throughout. Available in pullover and full-zip styles with washed and pigment-dyed finishes, backed by dedicated client care from our Los Angeles team.",
+    "serviceAreas": [
+      "Los Angeles, CA"
+    ],
+    "specifications": {
+      "Fit": "Oversized, dropped shoulder, boxy body",
+      "Care": "Machine wash cold, tumble dry low",
+      "Sizes": "S through XXL, unisex",
+      "Fabric": "Heavyweight brushed fleece, pre-shrunk",
+      "Styles": "Pullover and full-zip",
+      "Category": "Oversized Hoodies"
+    },
+    "featuredImageUrl": "/assets/cpt/ad23ee7bee5ce8b8.webp",
+    "imagePromptVersion": 2,
+    "contentSchemaVersion": 3
+  },
+  "featuredImageUrl": "/assets/cpt/ad23ee7bee5ce8b8.webp",
+  "seoMetadata": {
+    "h1": "Oversized Hoodies",
+    "firstH2": "Explore Oversized Hoodies",
+    "schemas": [
+      {
+        "sku": "CNL-OVSZ-HOODIE-01",
+        "name": "Oversized Hoodies",
+        "@type": "Product",
+        "brand": {
+          "name": "Cinder & Loom",
+          "@type": "Brand"
+        },
+        "offers": {
+          "url": "https://wlr-cinder-loom-3f617b38.vercel.app/products/oversized-hoodies",
+          "@type": "Offer",
+          "price": 88,
+          "availability": "https://schema.org/InStock",
+          "priceCurrency": "USD"
+        },
+        "@context": "https://schema.org",
+        "description": "The Cinder & Loom oversized hoodie is cut from heavyweight pre-shrunk fleece with dropped shoulders, a double-layer hood, and reinforced stitching throughout. Available in pullover and full-zip styles with washed and pigment-dyed finishes, backed by dedicated client care from our Los Angeles team."
+      },
+      {
+        "@type": "FAQPage",
+        "@context": "https://schema.org",
+        "mainEntity": [
+          {
+            "name": "How do oversized hoodies fit compared to standard hoodies?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "They run one to two sizes roomier through the body and shoulders with a boxy, dropped-shoulder cut. If you want a less exaggerated drape, size down one.",
+              "@type": "Answer"
+            }
+          },
+          {
+            "name": "Will the oversized fit stretch out or shrink over time?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "The heavyweight fleece is pre-shrunk and dense enough to hold its shape. Wash cold and tumble low to keep the silhouette intact.",
+              "@type": "Answer"
+            }
+          },
+          {
+            "name": "Do you offer pullover and zip versions?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "Yes. The oversized block comes in both pullover and full-zip styles, finished in washed and pigment-dyed colorways.",
+              "@type": "Answer"
+            }
+          },
+          {
+            "name": "How fast do orders ship from Los Angeles?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "Orders ship from Los Angeles, CA with tracking provided at checkout. Contact our client care team for current delivery timelines.",
+              "@type": "Answer"
+            }
+          }
+        ]
+      },
+      {
+        "url": "https://wlr-cinder-loom-3f617b38.vercel.app",
+        "name": "Cinder & Loom",
+        "@type": "LocalBusiness",
+        "@context": "https://schema.org",
+        "description": "Discover oversized hoodies with Cinder & Loom. Featuring verified standards and dedicated client care in Los Angeles. Request a quote today."
+      }
+    ],
+    "metaTitle": "Oversized Hoodies by Cinder & Loom - Official Site |...",
+    "keywordDensity": 1.93,
+    "primaryKeyword": "oversized hoodies",
+    "metaDescription": "Discover oversized hoodies with Cinder & Loom. Featuring verified standards and dedicated client care in Los Angeles. Request a quote today.",
+    "focusKeywordInSlug": true
+  },
+  "updatedAt": "2026-12-11T15:44:32.680Z"
+}

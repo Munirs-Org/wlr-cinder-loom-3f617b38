@@ -1,0 +1,257 @@
+{
+  "id": "66e4ba06-e804-46c5-8c15-e406c50a4412",
+  "title": "Denim Overshirts",
+  "slug": "denim-overshirts",
+  "primaryKeyword": "denim overshirts",
+  "categoryId": null,
+  "categoryName": null,
+  "categorySlug": null,
+  "tags": [],
+  "content": {
+    "cta": {
+      "headline": "Layer Up With Denim Overshirts",
+      "buttonLink": "/contact?service=Denim%20Overshirts",
+      "buttonText": "Add to Cart",
+      "description": "Add your denim overshirt to cart today, or contact our Los Angeles team for fit and styling help."
+    },
+    "sku": "DENIM-OVERSHIRTS-01",
+    "faqs": [
+      {
+        "answer": "They run relaxed and oversized by design, made to layer over heavyweight tees or hoodies. If you prefer a closer fit, consider sizing down.",
+        "question": "How do denim overshirts fit?"
+      },
+      {
+        "answer": "Machine wash cold inside out with like colors, then hang dry. The pre-washed finish helps limit shrink and keeps the color looking lived in.",
+        "question": "How should I care for my denim overshirt?"
+      },
+      {
+        "answer": "Absolutely. Overshirts are built for layering and pair perfectly with our zip-up fleece hoodies for colder days.",
+        "question": "Can I wear a denim overshirt with a hoodie?"
+      },
+      {
+        "answer": "Yes. Cinder & Loom is based in Los Angeles, CA, and ships denim overshirts nationwide through direct online checkout.",
+        "question": "Do you ship outside Los Angeles?"
+      }
+    ],
+    "hero": {
+      "ctaLink": "/contact?service=Denim%20Overshirts",
+      "ctaText": "Add to Cart",
+      "headline": "Denim Overshirts",
+      "subheadline": "Layered denim overshirts built for everyday streetwear. Shop heavyweight washes and relaxed fits with direct online checkout."
+    },
+    "price": 128,
+    "slots": {
+      "internal_link_1": "/shop",
+      "internal_link_2": "/contact",
+      "internal_link_3": "/products/zip-up-fleece-hoodies"
+    },
+    "excerpt": "Cinder & Loom denim overshirts are heavyweight, pre-washed layering pieces cut in a relaxed streetwear fit with button closures and functional chest pockets. Ea",
+    "process": {
+      "steps": [
+        {
+          "title": "Browse the Collection",
+          "stepNumber": 1,
+          "description": "Explore denim overshirts and matching streetwear pieces across the Cinder & Loom shop."
+        },
+        {
+          "title": "Pick Your Size",
+          "stepNumber": 2,
+          "description": "Choose your size using our relaxed-fit guidance for true oversized layering."
+        },
+        {
+          "title": "Add to Cart",
+          "stepNumber": 3,
+          "description": "Add your overshirt to the cart and review your order in one place."
+        },
+        {
+          "title": "Check Out Securely",
+          "stepNumber": 4,
+          "description": "Complete secure checkout and our team confirms your order right away."
+        }
+      ],
+      "headline": "How to Order Your Denim Overshirt"
+    },
+    "currency": "USD",
+    "features": [
+      {
+        "title": "Layered Denim Construction",
+        "description": "Sturdy denim panels layered for depth, structure, and a distinct streetwear silhouette."
+      },
+      {
+        "title": "Relaxed Oversized Fit",
+        "description": "Roomy cut designed to layer over heavyweight tees and hoodies without bunching."
+      },
+      {
+        "title": "Washed-In Character",
+        "description": "Pre-washed finishes deliver softness and lived-in texture from the very first wear."
+      },
+      {
+        "title": "Direct Online Checkout",
+        "description": "Add to cart and complete your order in minutes with secure online checkout."
+      },
+      {
+        "title": "Dedicated Client Care",
+        "description": "Our Los Angeles team answers fit, styling, and order questions quickly and personally."
+      }
+    ],
+    "overview": [
+      "Cinder & Loom denim overshirts bring layered, washed-out texture to your rotation. Cut for a relaxed streetwear fit, they work as a shirt, jacket, or mid-layer.",
+      "Designed for Los Angeles style and shipped nationwide, every overshirt is checked against our quality standards before it ships. Add to cart and check out in minutes."
+    ],
+    "sections": [
+      {
+        "id": "explore",
+        "bullets": [
+          "Relaxed, oversized layering fit",
+          "Washed and layered denim finishes",
+          "Wear as shirt, jacket, or mid-layer",
+          "Button-front styling with chest pockets",
+          "Pairs with heavyweight tees and hoodies"
+        ],
+        "eyebrow": "The Collection",
+        "heading": "Explore Denim Overshirts",
+        "layoutHint": "split-image",
+        "paragraphs": [
+          "Our denim overshirts are built as true layering pieces: roomy through the body, easy to wear open or buttoned, and finished in washed and layered denim treatments that age well."
+        ]
+      },
+      {
+        "id": "details",
+        "bullets": [
+          "Heavyweight denim with durable seams",
+          "Pre-washed for softness and reduced shrink",
+          "Button closures and functional pockets",
+          "Colorfast finishes that wear in, not out"
+        ],
+        "eyebrow": "Construction",
+        "heading": "Built Heavy, Washed Right",
+        "layoutHint": "icon-list",
+        "paragraphs": [
+          "Every overshirt uses sturdy denim with reinforced stitching and quality hardware. Washes are applied for lived-in character, so each piece feels broken in from day one."
+        ]
+      },
+      {
+        "id": "styling",
+        "bullets": [
+          "Over an oversized tee for easy texture",
+          "Under a zip hoodie for cold-weather layering",
+          "With acid-wash tees for a full street look",
+          "Dressed up with selvedge denim bottoms"
+        ],
+        "eyebrow": "How To Wear It",
+        "heading": "One Overshirt, Endless Layers",
+        "layoutHint": "card-grid",
+        "paragraphs": [
+          "Throw it over a graphic tee for a casual fit, or layer it under a hoodie for colder nights. It slots straight into a streetwear wardrobe without trying too hard."
+        ]
+      },
+      {
+        "id": "checkout",
+        "bullets": [
+          "Direct online cart and secure checkout",
+          "Verified quality standards on every order",
+          "Dedicated client care before and after purchase",
+          "Internal links to /shop and /contact"
+        ],
+        "eyebrow": "Shopping With Us",
+        "heading": "Direct Cart, Fast Checkout",
+        "layoutHint": "checklist",
+        "paragraphs": [
+          "Shopping is simple: pick your size, add to cart, and check out directly online. Questions on fit or styling? Our Los Angeles team is ready to help."
+        ]
+      }
+    ],
+    "inventory": 18,
+    "description": "Cinder & Loom denim overshirts are heavyweight, pre-washed layering pieces cut in a relaxed streetwear fit with button closures and functional chest pockets. Each shirt is inspected against our verified quality standards before shipping. Backed by dedicated client care from our Los Angeles team.",
+    "serviceAreas": [
+      "Los Angeles, CA"
+    ],
+    "specifications": {
+      "Fit": "Relaxed / Oversized",
+      "Care": "Machine wash cold, hang dry",
+      "Fabric": "Heavyweight pre-washed denim",
+      "Category": "Layered Denim Overshirts",
+      "Delivery": "Nationwide shipping from Los Angeles, CA",
+      "Features": "Button front, chest pockets, reinforced stitching"
+    },
+    "featuredImageUrl": "/assets/cpt/b86cfd1de61b708a.webp",
+    "imagePromptVersion": 2,
+    "contentSchemaVersion": 3
+  },
+  "featuredImageUrl": "/assets/cpt/b86cfd1de61b708a.webp",
+  "seoMetadata": {
+    "h1": "Denim Overshirts",
+    "firstH2": "Explore Denim Overshirts",
+    "schemas": [
+      {
+        "sku": "DENIM-OVERSHIRTS-01",
+        "name": "Denim Overshirts",
+        "@type": "Product",
+        "brand": {
+          "name": "Cinder & Loom",
+          "@type": "Brand"
+        },
+        "offers": {
+          "url": "https://wlr-cinder-loom-3f617b38.vercel.app/products/denim-overshirts",
+          "@type": "Offer",
+          "price": 128,
+          "availability": "https://schema.org/InStock",
+          "priceCurrency": "USD"
+        },
+        "@context": "https://schema.org",
+        "description": "Cinder & Loom denim overshirts are heavyweight, pre-washed layering pieces cut in a relaxed streetwear fit with button closures and functional chest pockets. Each shirt is inspected against our verified quality standards before shipping. Backed by dedicated client care from our Los Angeles team."
+      },
+      {
+        "@type": "FAQPage",
+        "@context": "https://schema.org",
+        "mainEntity": [
+          {
+            "name": "How do denim overshirts fit?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "They run relaxed and oversized by design, made to layer over heavyweight tees or hoodies. If you prefer a closer fit, consider sizing down.",
+              "@type": "Answer"
+            }
+          },
+          {
+            "name": "How should I care for my denim overshirt?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "Machine wash cold inside out with like colors, then hang dry. The pre-washed finish helps limit shrink and keeps the color looking lived in.",
+              "@type": "Answer"
+            }
+          },
+          {
+            "name": "Can I wear a denim overshirt with a hoodie?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "Absolutely. Overshirts are built for layering and pair perfectly with our zip-up fleece hoodies for colder days.",
+              "@type": "Answer"
+            }
+          },
+          {
+            "name": "Do you ship outside Los Angeles?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "Yes. Cinder & Loom is based in Los Angeles, CA, and ships denim overshirts nationwide through direct online checkout.",
+              "@type": "Answer"
+            }
+          }
+        ]
+      },
+      {
+        "url": "https://wlr-cinder-loom-3f617b38.vercel.app",
+        "name": "Cinder & Loom",
+        "@type": "LocalBusiness",
+        "@context": "https://schema.org",
+        "description": "Discover denim overshirts with Cinder & Loom. Featuring verified standards and dedicated client care in Los Angeles. Contact our team today."
+      }
+    ],
+    "metaTitle": "Denim Overshirts by Cinder & Loom - Official Site |...",
+    "keywordDensity": 3.39,
+    "primaryKeyword": "denim overshirts",
+    "metaDescription": "Discover denim overshirts with Cinder & Loom. Featuring verified standards and dedicated client care in Los Angeles. Contact our team today.",
+    "focusKeywordInSlug": true
+  },
+  "updatedAt": "2026-12-11T15:44:46.637Z"
+}

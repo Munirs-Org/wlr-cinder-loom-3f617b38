@@ -1,0 +1,286 @@
+{
+  "id": "5f3cc4f1-804d-4387-8eaf-e2e006b7a58c",
+  "title": "Washed Denim Jackets",
+  "slug": "washed-denim-jackets",
+  "primaryKeyword": "washed denim jackets",
+  "categoryId": null,
+  "categoryName": null,
+  "categorySlug": null,
+  "tags": [],
+  "content": {
+    "cta": {
+      "headline": "Ready to Wear Real Denim?",
+      "buttonLink": "/contact?service=Washed%20Denim%20Jackets",
+      "buttonText": "Add to Cart",
+      "description": "Browse the full washed denim collection, add your fit to cart and check out directly, or contact our team for sizing and styling support."
+    },
+    "sku": "WASHED-DENIM-JACKET-01",
+    "faqs": [
+      {
+        "answer": "Our jackets are garment-washed for a soft, broken-in feel from day one, with heavyweight structure that softens further with wear.",
+        "answer2": "",
+        "question": "What does a washed denim jacket feel like?",
+        "answerFull": "",
+        "answerExtra": "",
+        "answer_full": ""
+      },
+      {
+        "answer": "All fits run true to size with room to layer. Use our fit comparison table or contact the Cinder & Loom team for personalized sizing help.",
+        "question": "How do I choose the right size?"
+      },
+      {
+        "answer": "Yes. Jackets ship from our Los Angeles studio to customers nationwide, with direct online cart and checkout on every order.",
+        "question": "Do the jackets ship outside Los Angeles?"
+      },
+      {
+        "answer": "Absolutely. Washed denim jackets layer perfectly with our heavyweight tees, acid-wash shirts, hoodies and layered denim overshirts.",
+        "question": "Can I pair these with other Cinder & Loom pieces?"
+      }
+    ],
+    "hero": {
+      "ctaLink": "/contact?service=Washed%20Denim%20Jackets",
+      "ctaText": "Add to Cart",
+      "headline": "Washed Denim Jackets",
+      "subheadline": "Heavyweight washed denim jackets built for layering, made to break in beautifully. Shop direct from Cinder & Loom with fast checkout from Los Angeles."
+    },
+    "price": 128,
+    "slots": {
+      "internalLinks": "/shop, /contact, /products/denim-overshirts"
+    },
+    "excerpt": "Our washed denim jackets are cut from heavyweight garment-washed denim in relaxed, oversized and cropped streetwear fits. Every unit is verified for stitching, ",
+    "process": {
+      "steps": [
+        {
+          "title": "Browse the Collection",
+          "stepNumber": 1,
+          "description": "Explore washed denim jackets, selvedge styles and denim overshirts across the Cinder & Loom shop."
+        },
+        {
+          "title": "Pick Your Fit",
+          "stepNumber": 2,
+          "description": "Choose relaxed, oversized or cropped. Unsure? Contact our client care team for sizing guidance."
+        },
+        {
+          "title": "Add to Cart",
+          "stepNumber": 3,
+          "description": "Secure direct checkout with verified stock, quality checks and clear dispatch confirmation."
+        },
+        {
+          "title": "Wear It In",
+          "stepNumber": 4,
+          "description": "Your jacket arrives pre-washed and broken in, ready to layer and fade even better over time."
+        }
+      ],
+      "headline": "How to Get Your Jacket"
+    },
+    "currency": "USD",
+    "features": [
+      {
+        "title": "Heavyweight Wash Denim",
+        "description": "Thick, garment-washed denim that softens with wear while holding its structured shape wash after wash."
+      },
+      {
+        "title": "Streetwear-First Fits",
+        "description": "Relaxed, oversized and cropped cuts designed to layer over heavyweight tees, hoodies and overshirts."
+      },
+      {
+        "title": "Verified Quality Standards",
+        "description": "Every jacket passes a hands-on inspection for stitching, hardware and wash consistency before it ships."
+      },
+      {
+        "title": "Direct Cart Checkout",
+        "description": "No marketplaces or middlemen. Add to cart, check out securely and we dispatch from our studio."
+      },
+      {
+        "title": "Dedicated Client Care",
+        "description": "Our Los Angeles team answers sizing, styling and care questions so you buy the right jacket first time."
+      }
+    ],
+    "overview": [
+      "Our washed denim jackets bring vintage character to modern streetwear silhouettes. Each jacket is garment-washed for lived-in softness with a structured fit that layers cleanly over hoodies and tees.",
+      "Designed for the Los Angeles streetwear scene and shipped nationwide, every piece is stocked and verified in-house. Add yours to cart for direct online checkout, or contact our team for sizing guidance."
+    ],
+    "sections": [
+      {
+        "id": "explore-jackets",
+        "bullets": [
+          "Heavyweight washed denim with vintage fade finish",
+          "Relaxed, oversized and cropped streetwear fits",
+          "Button-front closures with reinforced stitching",
+          "Layers easily over hoodies and acid-wash tees",
+          "Verified quality checks before every order ships"
+        ],
+        "eyebrow": "The Collection",
+        "heading": "Explore Washed Denim Jackets",
+        "layoutHint": "split-image",
+        "paragraphs": []
+      },
+      {
+        "id": "whats-included",
+        "stats": [
+          {
+            "label": "Studio & Dispatch Location",
+            "value": "Los Angeles"
+          },
+          {
+            "label": "Units Verified Before Shipping",
+            "value": "100%"
+          }
+        ],
+        "bullets": [
+          "Pre-washed, pre-shrunk heavyweight denim fabric",
+          "Quality inspection on every unit before dispatch",
+          "Size guidance from our client care team",
+          "Care instructions to preserve the wash and fade",
+          "Sewing and hardware guarantees on every jacket"
+        ],
+        "eyebrow": "What You Get",
+        "heading": "Every Jacket, Fully Verified",
+        "layoutHint": "icon-list",
+        "paragraphs": []
+      },
+      {
+        "id": "fit-and-wash",
+        "table": {
+          "rows": [
+            [
+              "Relaxed",
+              "Classic straight body",
+              "Everyday wear over tees"
+            ],
+            [
+              "Oversized",
+              "Drop shoulder, boxy",
+              "Layering over hoodies"
+            ],
+            [
+              "Cropped",
+              "Shortened hem, wide chest",
+              "High-waist styling"
+            ]
+          ],
+          "headers": [
+            "Fit",
+            "Silhouette",
+            "Best For"
+          ]
+        },
+        "bullets": [
+          "Relaxed fit for classic everyday layering",
+          "Oversized fit for drop-shoulder streetwear looks",
+          "Cropped fit for a boxy, modern silhouette",
+          "True-to-size shoulders with room to layer"
+        ],
+        "eyebrow": "Fit Guide",
+        "heading": "Find Your Perfect Fit",
+        "layoutHint": "comparison-table",
+        "paragraphs": []
+      },
+      {
+        "id": "why-cinder-loom",
+        "bullets": [
+          "Designed and stocked in Los Angeles, CA",
+          "Direct online cart with secure checkout",
+          "Paired with selvedge denim and denim overshirts",
+          "Dedicated client care for every order"
+        ],
+        "eyebrow": "Why Cinder & Loom",
+        "heading": "Built Different, Worn Harder",
+        "layoutHint": "card-grid",
+        "paragraphs": []
+      }
+    ],
+    "inventory": 18,
+    "description": "Our washed denim jackets are cut from heavyweight garment-washed denim in relaxed, oversized and cropped streetwear fits. Every unit is verified for stitching, hardware and wash consistency before dispatch from our Los Angeles studio, with dedicated client care included on every order.",
+    "serviceAreas": [
+      "Los Angeles, CA"
+    ],
+    "specifications": {
+      "Care": "Machine wash cold, hang dry to preserve fade",
+      "Fabric": "Heavyweight garment-washed cotton denim",
+      "Category": "Washed Denim Jackets",
+      "Dispatch": "Ships from Los Angeles, CA",
+      "Guarantee": "Verified quality inspection on every unit",
+      "Fits Available": "Relaxed, Oversized, Cropped"
+    },
+    "featuredImageUrl": "/assets/cpt/fbcb2da536c89e7c.webp",
+    "imagePromptVersion": 2,
+    "contentSchemaVersion": 3
+  },
+  "featuredImageUrl": "/assets/cpt/fbcb2da536c89e7c.webp",
+  "seoMetadata": {
+    "h1": "Washed Denim Jackets",
+    "firstH2": "Explore Washed Denim Jackets",
+    "schemas": [
+      {
+        "sku": "WASHED-DENIM-JACKET-01",
+        "name": "Washed Denim Jackets",
+        "@type": "Product",
+        "brand": {
+          "name": "Cinder & Loom",
+          "@type": "Brand"
+        },
+        "offers": {
+          "url": "https://wlr-cinder-loom-3f617b38.vercel.app/products/washed-denim-jackets",
+          "@type": "Offer",
+          "price": 128,
+          "availability": "https://schema.org/InStock",
+          "priceCurrency": "USD"
+        },
+        "@context": "https://schema.org",
+        "description": "Our washed denim jackets are cut from heavyweight garment-washed denim in relaxed, oversized and cropped streetwear fits. Every unit is verified for stitching, hardware and wash consistency before dispatch from our Los Angeles studio, with dedicated client care included on every order."
+      },
+      {
+        "@type": "FAQPage",
+        "@context": "https://schema.org",
+        "mainEntity": [
+          {
+            "name": "What does a washed denim jacket feel like?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "Our jackets are garment-washed for a soft, broken-in feel from day one, with heavyweight structure that softens further with wear.",
+              "@type": "Answer"
+            }
+          },
+          {
+            "name": "How do I choose the right size?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "All fits run true to size with room to layer. Use our fit comparison table or contact the Cinder & Loom team for personalized sizing help.",
+              "@type": "Answer"
+            }
+          },
+          {
+            "name": "Do the jackets ship outside Los Angeles?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "Yes. Jackets ship from our Los Angeles studio to customers nationwide, with direct online cart and checkout on every order.",
+              "@type": "Answer"
+            }
+          },
+          {
+            "name": "Can I pair these with other Cinder & Loom pieces?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "Absolutely. Washed denim jackets layer perfectly with our heavyweight tees, acid-wash shirts, hoodies and layered denim overshirts.",
+              "@type": "Answer"
+            }
+          }
+        ]
+      },
+      {
+        "url": "https://wlr-cinder-loom-3f617b38.vercel.app",
+        "name": "Cinder & Loom",
+        "@type": "LocalBusiness",
+        "@context": "https://schema.org",
+        "description": "Discover washed denim jackets with Cinder & Loom. Featuring verified standards and dedicated client care in Los Angeles. Inquire online now."
+      }
+    ],
+    "metaTitle": "Washed Denim Jackets | Cinder & Loom Official Site |...",
+    "keywordDensity": 3.87,
+    "primaryKeyword": "washed denim jackets",
+    "metaDescription": "Discover washed denim jackets with Cinder & Loom. Featuring verified standards and dedicated client care in Los Angeles. Inquire online now.",
+    "focusKeywordInSlug": true
+  },
+  "updatedAt": "2026-12-11T15:44:48.261Z"
+}

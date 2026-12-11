@@ -1,0 +1,292 @@
+{
+  "id": "68b5692b-aa0e-4ca7-97ec-62020a59ba53",
+  "title": "Heavyweight Graphic Tees",
+  "slug": "heavyweight-graphic-tees",
+  "primaryKeyword": "heavyweight graphic tees",
+  "categoryId": null,
+  "categoryName": null,
+  "categorySlug": null,
+  "tags": [],
+  "content": {
+    "cta": {
+      "headline": "Grab Your Heavyweight Graphic Tee",
+      "buttonLink": "/contact?service=Heavyweight%20Graphic%20Tees",
+      "buttonText": "Add to Cart",
+      "description": "Sizes move fast on core colorways. Add your heavyweight graphic tee to cart now, or contact our team for fit help."
+    },
+    "sku": "CL-HWT-TEE-01",
+    "faqs": [
+      {
+        "answer": "Each tee uses dense heavyweight cotton jersey with reinforced taping, giving it a structured drape that holds its shape wash after wash.",
+        "question": "How heavy is the fabric on these heavyweight graphic tees?"
+      },
+      {
+        "answer": "The cut is boxy and oversized-friendly. Order your usual size for a relaxed streetwear fit, or size up for extra drape.",
+        "question": "What fit should I expect?"
+      },
+      {
+        "answer": "No. Graphics are screen printed for durability. Machine wash cold and tumble dry low to keep prints bold long term.",
+        "question": "Do the graphics fade in the wash?"
+      },
+      {
+        "answer": "All orders ship from our Los Angeles, CA operation, and our client care team is available for sizing and order questions.",
+        "question": "Where do orders ship from?"
+      }
+    ],
+    "hero": {
+      "ctaLink": "/contact?service=Heavyweight%20Graphic%20Tees",
+      "ctaText": "Add to Cart",
+      "headline": "Heavyweight Graphic Tees",
+      "subheadline": "Built heavy, printed bold, made to outlast the hype. Shop heavyweight graphic tees from Cinder & Loom with direct online cart and checkout."
+    },
+    "price": 48,
+    "slots": {
+      "internal_link_shop": "/shop",
+      "internal_link_contact": "/contact",
+      "internal_link_oversized_hoodies": "/products/oversized-hoodies"
+    },
+    "excerpt": "Cinder & Loom heavyweight graphic tees combine dense heavyweight cotton jersey with original screen printed streetwear graphics. Each tee features a boxy oversi",
+    "process": {
+      "steps": [
+        {
+          "title": "Browse the Shop",
+          "stepNumber": 1,
+          "description": "Explore heavyweight graphic tees and matching streetwear pieces across the full Cinder & Loom collection."
+        },
+        {
+          "title": "Pick Your Size",
+          "stepNumber": 2,
+          "description": "Use our fit guidance or message client care for sizing help on the boxy streetwear cut."
+        },
+        {
+          "title": "Add to Cart",
+          "stepNumber": 3,
+          "description": "Select your tee, add it to cart and pair it with hoodies or denim jackets in one order."
+        },
+        {
+          "title": "Checkout & Wear",
+          "stepNumber": 4,
+          "description": "Complete secure checkout and your tee ships from Los Angeles, CA ready to wear."
+        }
+      ],
+      "headline": "From Browse to Doorstep"
+    },
+    "currency": "USD",
+    "features": [
+      {
+        "title": "Real Heavyweight Feel",
+        "description": "Dense cotton jersey gives every tee structure, drape and durability you can feel instantly."
+      },
+      {
+        "title": "Graphics That Last",
+        "description": "Screen printed artwork engineered to stay bold through repeated wash and wear cycles."
+      },
+      {
+        "title": "Boxy Streetwear Fit",
+        "description": "Oversized-friendly cut with a ribbed collar that keeps its shape over time."
+      },
+      {
+        "title": "Los Angeles Made Energy",
+        "description": "Designed and fulfilled from Los Angeles, CA with streetwear culture at the core."
+      },
+      {
+        "title": "Effortless Checkout",
+        "description": "Pick your size, add to cart and check out directly with no friction."
+      },
+      {
+        "title": "Dedicated Client Care",
+        "description": "Sizing questions and order support handled by our team before and after purchase."
+      }
+    ],
+    "overview": [
+      "Heavyweight graphic tees from Cinder & Loom pair dense, structured cotton with original streetwear graphics designed in Los Angeles, CA.",
+      "Made for people who want tees with real weight and presence. Add your size to the cart and check out in seconds."
+    ],
+    "sections": [
+      {
+        "id": "explore",
+        "bullets": [
+          "Dense cotton with structured drape",
+          "Original graphics printed to last",
+          "Boxy streetwear fit, true to size",
+          "Ribbed collar that keeps its shape",
+          "Direct online cart and checkout"
+        ],
+        "eyebrow": "The Collection",
+        "heading": "Explore Heavyweight Graphic Tees",
+        "layoutHint": "split-image",
+        "paragraphs": [
+          "Our heavyweight graphic tees are cut boxy, sewn dense and screen printed with artwork that holds up wash after wash. Every tee ships from our Los Angeles, CA operation with direct cart checkout."
+        ]
+      },
+      {
+        "id": "whats-included",
+        "table": {
+          "rows": [
+            [
+              "Fit",
+              "Boxy, oversized-friendly streetwear cut"
+            ],
+            [
+              "Print",
+              "Screen printed original graphics"
+            ],
+            [
+              "Collar",
+              "Ribbed knit, shape-retaining"
+            ],
+            [
+              "Care",
+              "Machine wash cold, tumble low"
+            ],
+            [
+              "Ships from",
+              "Los Angeles, CA"
+            ]
+          ],
+          "headers": [
+            "Spec",
+            "Detail"
+          ]
+        },
+        "bullets": [
+          "Heavyweight cotton jersey body",
+          "Reinforced shoulder-to-shoulder taping",
+          "Double-needle hem and sleeves",
+          "Pre-shrunk to hold its fit",
+          "Tear-away label for clean comfort"
+        ],
+        "eyebrow": "Build & Details",
+        "heading": "Built Heavy, Detailed Right",
+        "layoutHint": "comparison-table",
+        "paragraphs": [
+          "Every tee is specified for durability and everyday wear, from fabric weight to finishing. Here is exactly what goes into each piece."
+        ]
+      },
+      {
+        "id": "why-us",
+        "bullets": [
+          "Verified quality standards on every style",
+          "Dedicated client care for sizing help",
+          "Designed and fulfilled in Los Angeles, CA",
+          "Seamless pairing with oversized hoodies",
+          "Fast, direct online checkout"
+        ],
+        "eyebrow": "Why Cinder & Loom",
+        "heading": "Streetwear Standards, Verified",
+        "layoutHint": "icon-list",
+        "paragraphs": [
+          "We hold every style to verified quality standards before it hits the shop, and our Los Angeles team backs every order with dedicated client care."
+        ]
+      },
+      {
+        "id": "style-it",
+        "bullets": [
+          "Solo with washed denim for clean fits",
+          "Layered under pullover hoodies",
+          "Under selvedge denim jackets in fall",
+          "Paired with acid-wash tees for texture",
+          "Finished with layered denim overshirts"
+        ],
+        "eyebrow": "Style It",
+        "heading": "Layer It Your Way",
+        "layoutHint": "card-grid",
+        "paragraphs": [
+          "Heavyweight graphic tees anchor any fit. Wear them solo in summer or stack them under hoodies and denim overshirts when the temperature drops."
+        ]
+      }
+    ],
+    "inventory": 18,
+    "description": "Cinder & Loom heavyweight graphic tees combine dense heavyweight cotton jersey with original screen printed streetwear graphics. Each tee features a boxy oversized-friendly fit, reinforced shoulder taping and a ribbed collar that keeps its shape. Backed by verified quality standards and dedicated client care from Los Angeles, CA.",
+    "serviceAreas": [
+      "Los Angeles, CA"
+    ],
+    "specifications": {
+      "Fit": "Boxy, oversized-friendly streetwear cut",
+      "Care": "Machine wash cold, tumble dry low",
+      "Print": "Screen printed original graphics",
+      "Fabric": "Heavyweight cotton jersey, pre-shrunk",
+      "Category": "Heavyweight Graphic Tees",
+      "Fulfillment": "Ships from Los Angeles, CA"
+    },
+    "featuredImageUrl": "/assets/cpt/09de0eb9a219a421.webp",
+    "imagePromptVersion": 2,
+    "contentSchemaVersion": 3
+  },
+  "featuredImageUrl": "/assets/cpt/09de0eb9a219a421.webp",
+  "seoMetadata": {
+    "h1": "Heavyweight Graphic Tees",
+    "firstH2": "Explore Heavyweight Graphic Tees",
+    "schemas": [
+      {
+        "sku": "CL-HWT-TEE-01",
+        "name": "Heavyweight Graphic Tees",
+        "@type": "Product",
+        "brand": {
+          "name": "Cinder & Loom",
+          "@type": "Brand"
+        },
+        "offers": {
+          "url": "https://wlr-cinder-loom-3f617b38.vercel.app/products/heavyweight-graphic-tees",
+          "@type": "Offer",
+          "price": 48,
+          "availability": "https://schema.org/InStock",
+          "priceCurrency": "USD"
+        },
+        "@context": "https://schema.org",
+        "description": "Cinder & Loom heavyweight graphic tees combine dense heavyweight cotton jersey with original screen printed streetwear graphics. Each tee features a boxy oversized-friendly fit, reinforced shoulder taping and a ribbed collar that keeps its shape. Backed by verified quality standards and dedicated client care from Los Angeles, CA."
+      },
+      {
+        "@type": "FAQPage",
+        "@context": "https://schema.org",
+        "mainEntity": [
+          {
+            "name": "How heavy is the fabric on these heavyweight graphic tees?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "Each tee uses dense heavyweight cotton jersey with reinforced taping, giving it a structured drape that holds its shape wash after wash.",
+              "@type": "Answer"
+            }
+          },
+          {
+            "name": "What fit should I expect?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "The cut is boxy and oversized-friendly. Order your usual size for a relaxed streetwear fit, or size up for extra drape.",
+              "@type": "Answer"
+            }
+          },
+          {
+            "name": "Do the graphics fade in the wash?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "No. Graphics are screen printed for durability. Machine wash cold and tumble dry low to keep prints bold long term.",
+              "@type": "Answer"
+            }
+          },
+          {
+            "name": "Where do orders ship from?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "All orders ship from our Los Angeles, CA operation, and our client care team is available for sizing and order questions.",
+              "@type": "Answer"
+            }
+          }
+        ]
+      },
+      {
+        "url": "https://wlr-cinder-loom-3f617b38.vercel.app",
+        "name": "Cinder & Loom",
+        "@type": "LocalBusiness",
+        "@context": "https://schema.org",
+        "description": "Discover heavyweight graphic tees with Cinder & Loom. Featuring verified standards and dedicated client care in Los Angeles. Contact us now."
+      }
+    ],
+    "metaTitle": "Heavyweight Graphic Tees by Cinder & Loom - Center |...",
+    "keywordDensity": 4.33,
+    "primaryKeyword": "heavyweight graphic tees",
+    "metaDescription": "Discover heavyweight graphic tees with Cinder & Loom. Featuring verified standards and dedicated client care in Los Angeles. Contact us now.",
+    "focusKeywordInSlug": true
+  },
+  "updatedAt": "2026-12-11T15:44:33.295Z"
+}

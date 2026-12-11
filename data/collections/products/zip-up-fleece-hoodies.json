@@ -1,0 +1,297 @@
+{
+  "id": "213af54f-7d3b-4219-9d4b-0718bdcb9b58",
+  "title": "Zip Up Fleece Hoodies",
+  "slug": "zip-up-fleece-hoodies",
+  "primaryKeyword": "zip-up fleece hoodies",
+  "categoryId": null,
+  "categoryName": null,
+  "categorySlug": null,
+  "tags": [],
+  "content": {
+    "cta": {
+      "headline": "Zip Into Your New Everyday Layer",
+      "buttonLink": "/contact?service=Zip%20Up%20Fleece%20Hoodies",
+      "buttonText": "Add to Cart",
+      "description": "Add your zip-up fleece hoodie to cart today, or contact our Los Angeles team for fit and fabric guidance before you check out."
+    },
+    "sku": "ZIP-UP-FLEECE-HO-01",
+    "faqs": [
+      {
+        "answer": "They run true to size with an oversized, unisex streetwear cut. Size down for a standard fit or stay true for the intended relaxed drape with dropped shoulders.",
+        "question": "How do zip-up fleece hoodies from Cinder & Loom fit?"
+      },
+      {
+        "answer": "Machine wash cold inside out with like colors and tumble dry low. This preserves the brushed fleece interior, the zipper hardware and the garment finish.",
+        "question": "How should I wash my zip-up fleece hoodie?"
+      },
+      {
+        "answer": "Yes. Our Los Angeles operation ships nationwide, with every order tracked and backed by dedicated client care from checkout through delivery.",
+        "question": "Do you ship outside Los Angeles?"
+      },
+      {
+        "answer": "Acid-wash t-shirts and heavyweight graphic tees sit perfectly underneath, while washed denim jackets and layered denim overshirts stack cleanly on top.",
+        "question": "What should I layer with a zip-up fleece hoodie?"
+      }
+    ],
+    "hero": {
+      "ctaLink": "/contact?service=Zip%20Up%20Fleece%20Hoodies",
+      "ctaText": "Add to Cart",
+      "headline": "Zip Up Fleece Hoodies",
+      "subheadline": "Heavyweight fleece zip-ups built for layering, built to last. Shop Cinder & Loom's Los Angeles streetwear staple with direct cart checkout."
+    },
+    "price": 88,
+    "slots": {
+      "ctaNote": "Questions on fit or fabric? Our Los Angeles team is ready to help.",
+      "heroImageAlt": "Model wearing a heavyweight zip-up fleece hoodie from Cinder & Loom in Los Angeles",
+      "breadcrumbLabel": "Zip Up Fleece Hoodies"
+    },
+    "excerpt": "Heavyweight zip-up fleece hoodie with a brushed interior, full-length metal zipper and oversized unisex streetwear fit. Double-lined hood, ribbed cuffs and rein",
+    "process": {
+      "steps": [
+        {
+          "title": "Pick Your Size",
+          "stepNumber": 1,
+          "description": "Use the fit guide to choose your oversized cut from S to XXL."
+        },
+        {
+          "title": "Add To Cart",
+          "stepNumber": 2,
+          "description": "Select your colorway and check out securely in a few clicks."
+        },
+        {
+          "title": "Quality Check & Ship",
+          "stepNumber": 3,
+          "description": "Each hoodie is inspected for fleece, zips and stitching before dispatch."
+        },
+        {
+          "title": "Wear & Reach Out",
+          "stepNumber": 4,
+          "description": "Questions on fit or care? Our client care team is one message away."
+        }
+      ],
+      "headline": "From Cart To Doorstep"
+    },
+    "currency": "USD",
+    "features": [
+      {
+        "title": "Heavyweight Fleece",
+        "description": "Brushed interior fleece delivers warmth and structure without the bulk or stiffness."
+      },
+      {
+        "title": "Full-Zip Function",
+        "description": "Smooth full-length metal zipper lets you layer up, vent out and style on the move."
+      },
+      {
+        "title": "Oversized Streetwear Fit",
+        "description": "Dropped shoulders and a relaxed body give the contemporary silhouette the culture expects."
+      },
+      {
+        "title": "Built To Last",
+        "description": "Reinforced seams, ribbed cuffs and a double-lined hood hold up wash after wash."
+      },
+      {
+        "title": "Secure Online Checkout",
+        "description": "Add to cart and check out directly with encrypted payments and order confirmation."
+      },
+      {
+        "title": "Dedicated Client Care",
+        "description": "Los Angeles-based support answers sizing, shipping and care questions fast."
+      }
+    ],
+    "overview": [
+      "Zip-up fleece hoodies from Cinder & Loom are cut for everyday streetwear wear, with a full-zip front, brushed fleece interior and relaxed contemporary fit.",
+      "Made for Los Angeles layering and beyond, each hoodie ships fast from our online store with secure checkout, easy sizing guidance and dedicated client care."
+    ],
+    "sections": [
+      {
+        "id": "explore-hoodies",
+        "bullets": [
+          "Heavyweight brushed fleece with a soft interior",
+          "Full-length metal zipper with storm-lined placket",
+          "Relaxed oversized fit with dropped shoulders",
+          "Double-lined hood that holds its shape",
+          "Ribbed cuffs and hem for a locked-in fit",
+          "Neutral and washed colorways for easy layering"
+        ],
+        "eyebrow": "The Collection",
+        "heading": "Explore Zip Up Fleece Hoodies",
+        "layoutHint": "split-image",
+        "paragraphs": [
+          "Our zip-up fleece hoodies pair heavyweight brushed fleece with a clean streetwear silhouette. Full-length zips, roomy hoods and dropped shoulders make them the easiest layer in your rotation."
+        ]
+      },
+      {
+        "id": "whats-included",
+        "table": {
+          "rows": [
+            [
+              "Fit",
+              "Oversized, unisex streetwear cut"
+            ],
+            [
+              "Fabric",
+              "Heavyweight brushed fleece"
+            ],
+            [
+              "Closure",
+              "Full-length metal zip"
+            ],
+            [
+              "Hood",
+              "Double-lined, structured"
+            ],
+            [
+              "Care",
+              "Machine wash cold, dry low"
+            ],
+            [
+              "Sizes",
+              "S to XXL"
+            ]
+          ],
+          "headers": [
+            "Spec",
+            "Detail"
+          ]
+        },
+        "bullets": [
+          "Sizing runs true with an oversized streetwear cut",
+          "Fleece weight holds structure without stiffness",
+          "Reinforced stitching at shoulders and zip seams",
+          "Machine wash cold, tumble dry low",
+          "Unisex sizing from S through XXL"
+        ],
+        "eyebrow": "Fit & Fabric",
+        "heading": "Built Heavy, Styled Oversized",
+        "layoutHint": "comparison-table",
+        "paragraphs": [
+          "Every hoodie is garment-finished for a broken-in feel from day one. Check the quick spec breakdown below before you add to cart."
+        ]
+      },
+      {
+        "id": "why-us",
+        "bullets": [
+          "Quality-checked fleece, zips and stitching",
+          "Direct online cart with secure checkout",
+          "Fast shipping from our Los Angeles operation",
+          "Dedicated client care on every order",
+          "Easy exchanges if the fit is off"
+        ],
+        "eyebrow": "Why Cinder & Loom",
+        "heading": "Streetwear Standards, Verified",
+        "layoutHint": "icon-list",
+        "paragraphs": [
+          "We hold every piece to verified quality standards before it hits your doorstep, backed by a Los Angeles-based team that actually answers."
+        ]
+      },
+      {
+        "id": "style-it-with",
+        "bullets": [
+          "Acid-wash t-shirts for a washed-out base layer",
+          "Heavyweight graphic tees under an open zip",
+          "Washed denim jackets over fleece for winter",
+          "Layered denim overshirts for texture contrast",
+          "Browse the full /shop for new drops"
+        ],
+        "eyebrow": "Complete The Fit",
+        "heading": "Layer It With The Rest",
+        "layoutHint": "card-grid",
+        "paragraphs": [
+          "Zip-up fleece hoodies are made to stack. Pair yours with acid-wash tees, heavyweight graphics or a washed denim overshirt for a full Cinder & Loom look."
+        ]
+      }
+    ],
+    "inventory": 18,
+    "description": "Heavyweight zip-up fleece hoodie with a brushed interior, full-length metal zipper and oversized unisex streetwear fit. Double-lined hood, ribbed cuffs and reinforced seams are quality-checked before every shipment. Backed by Cinder & Loom's dedicated Los Angeles client care and easy exchanges.",
+    "serviceAreas": [
+      "Los Angeles, CA"
+    ],
+    "specifications": {
+      "Fit": "Oversized unisex streetwear cut",
+      "Care": "Machine wash cold, tumble dry low",
+      "Fabric": "Heavyweight brushed fleece",
+      "Closure": "Full-length metal zipper",
+      "Category": "Streetwear & Contemporary Apparel / Hoodies",
+      "Delivery": "Fast nationwide shipping from Los Angeles, CA"
+    },
+    "featuredImageUrl": "/assets/cpt/322d375361f17ed1.webp",
+    "imagePromptVersion": 2,
+    "contentSchemaVersion": 3
+  },
+  "featuredImageUrl": "/assets/cpt/322d375361f17ed1.webp",
+  "seoMetadata": {
+    "h1": "Zip Up Fleece Hoodies",
+    "firstH2": "Explore Zip Up Fleece Hoodies",
+    "schemas": [
+      {
+        "sku": "ZIP-UP-FLEECE-HO-01",
+        "name": "Zip Up Fleece Hoodies",
+        "@type": "Product",
+        "brand": {
+          "name": "Cinder & Loom",
+          "@type": "Brand"
+        },
+        "offers": {
+          "url": "https://wlr-cinder-loom-3f617b38.vercel.app/products/zip-up-fleece-hoodies",
+          "@type": "Offer",
+          "price": 88,
+          "availability": "https://schema.org/InStock",
+          "priceCurrency": "USD"
+        },
+        "@context": "https://schema.org",
+        "description": "Heavyweight zip-up fleece hoodie with a brushed interior, full-length metal zipper and oversized unisex streetwear fit. Double-lined hood, ribbed cuffs and reinforced seams are quality-checked before every shipment. Backed by Cinder & Loom's dedicated Los Angeles client care and easy exchanges."
+      },
+      {
+        "@type": "FAQPage",
+        "@context": "https://schema.org",
+        "mainEntity": [
+          {
+            "name": "How do zip-up fleece hoodies from Cinder & Loom fit?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "They run true to size with an oversized, unisex streetwear cut. Size down for a standard fit or stay true for the intended relaxed drape with dropped shoulders.",
+              "@type": "Answer"
+            }
+          },
+          {
+            "name": "How should I wash my zip-up fleece hoodie?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "Machine wash cold inside out with like colors and tumble dry low. This preserves the brushed fleece interior, the zipper hardware and the garment finish.",
+              "@type": "Answer"
+            }
+          },
+          {
+            "name": "Do you ship outside Los Angeles?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "Yes. Our Los Angeles operation ships nationwide, with every order tracked and backed by dedicated client care from checkout through delivery.",
+              "@type": "Answer"
+            }
+          },
+          {
+            "name": "What should I layer with a zip-up fleece hoodie?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "Acid-wash t-shirts and heavyweight graphic tees sit perfectly underneath, while washed denim jackets and layered denim overshirts stack cleanly on top.",
+              "@type": "Answer"
+            }
+          }
+        ]
+      },
+      {
+        "url": "https://wlr-cinder-loom-3f617b38.vercel.app",
+        "name": "Cinder & Loom",
+        "@type": "LocalBusiness",
+        "@context": "https://schema.org",
+        "description": "Discover zip-up fleece hoodies with Cinder & Loom. Featuring verified standards and dedicated client care in Los Angeles. Call our team now."
+      }
+    ],
+    "metaTitle": "Zip Up Fleece Hoodies | Cinder & Loom Official Guide...",
+    "keywordDensity": 1.45,
+    "primaryKeyword": "zip-up fleece hoodies",
+    "metaDescription": "Discover zip-up fleece hoodies with Cinder & Loom. Featuring verified standards and dedicated client care in Los Angeles. Call our team now.",
+    "focusKeywordInSlug": true
+  },
+  "updatedAt": "2026-12-11T15:45:00.883Z"
+}

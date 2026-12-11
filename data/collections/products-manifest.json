@@ -1,0 +1,92 @@
+{
+  "postTypeSlug": "products",
+  "routePrefix": "/products",
+  "includeParentSlug": true,
+  "generatedAt": "2026-12-11T15:45:44.518Z",
+  "posts": [
+    {
+      "id": "805f25e0-ca55-44c4-ab65-951314548097",
+      "title": "Acid Wash T Shirts",
+      "slug": "acid-wash-t-shirts",
+      "url": "/products/acid-wash-t-shirts",
+      "categorySlug": null,
+      "categoryName": null,
+      "tags": [],
+      "excerpt": "Heavyweight 100% cotton acid wash t-shirt with a hand-finished wash, ribbed collar and reinforced seams.",
+      "price": 48,
+      "currency": "USD",
+      "featuredImageUrl": "/assets/cpt/29f2a30f1bab1f0d.webp",
+      "updatedAt": "2026-12-11T15:44:50.377Z"
+    },
+    {
+      "id": "68b5692b-aa0e-4ca7-97ec-62020a59ba53",
+      "title": "Heavyweight Graphic Tees",
+      "slug": "heavyweight-graphic-tees",
+      "url": "/products/heavyweight-graphic-tees",
+      "categorySlug": null,
+      "categoryName": null,
+      "tags": [],
+      "excerpt": "Cinder & Loom heavyweight graphic tees combine dense heavyweight cotton jersey with original screen printed streetwear graphics.",
+      "price": 48,
+      "currency": "USD",
+      "featuredImageUrl": "/assets/cpt/09de0eb9a219a421.webp",
+      "updatedAt": "2026-12-11T15:44:33.295Z"
+    },
+    {
+      "id": "3730775b-0cab-430f-95c6-bb0170d265f8",
+      "title": "Oversized Hoodies",
+      "slug": "oversized-hoodies",
+      "url": "/products/oversized-hoodies",
+      "categorySlug": null,
+      "categoryName": null,
+      "tags": [],
+      "excerpt": "The Cinder & Loom oversized hoodie is cut from heavyweight pre-shrunk fleece with dropped shoulders, a double-layer hood, and reinforced stitching.",
+      "price": 88,
+      "currency": "USD",
+      "featuredImageUrl": "/assets/cpt/ad23ee7bee5ce8b8.webp",
+      "updatedAt": "2026-12-11T15:44:32.680Z"
+    },
+    {
+      "id": "5f3cc4f1-804d-4387-8eaf-e2e006b7a58c",
+      "title": "Washed Denim Jackets",
+      "slug": "washed-denim-jackets",
+      "url": "/products/washed-denim-jackets",
+      "categorySlug": null,
+      "categoryName": null,
+      "tags": [],
+      "excerpt": "Our washed denim jackets are cut from heavyweight garment-washed denim in relaxed, oversized and cropped streetwear fits.",
+      "price": 128,
+      "currency": "USD",
+      "featuredImageUrl": "/assets/cpt/fbcb2da536c89e7c.webp",
+      "updatedAt": "2026-12-11T15:44:48.261Z"
+    },
+    {
+      "id": "66e4ba06-e804-46c5-8c15-e406c50a4412",
+      "title": "Denim Overshirts",
+      "slug": "denim-overshirts",
+      "url": "/products/denim-overshirts",
+      "categorySlug": null,
+      "categoryName": null,
+      "tags": [],
+      "excerpt": "Cinder & Loom denim overshirts are heavyweight, pre-washed layering pieces cut in a relaxed streetwear fit with button closures and functional chest pockets.",
+      "price": 128,
+      "currency": "USD",
+      "featuredImageUrl": "/assets/cpt/b86cfd1de61b708a.webp",
+      "updatedAt": "2026-12-11T15:44:46.637Z"
+    },
+    {
+      "id": "213af54f-7d3b-4219-9d4b-0718bdcb9b58",
+      "title": "Zip Up Fleece Hoodies",
+      "slug": "zip-up-fleece-hoodies",
+      "url": "/products/zip-up-fleece-hoodies",
+      "categorySlug": null,
+      "categoryName": null,
+      "tags": [],
+      "excerpt": "Heavyweight zip-up fleece hoodie with a brushed interior, full-length metal zipper and oversized unisex streetwear fit.",
+      "price": 88,
+      "currency": "USD",
+      "featuredImageUrl": "/assets/cpt/322d375361f17ed1.webp",
+      "updatedAt": "2026-12-11T15:45:00.883Z"
+    }
+  ]
+}
